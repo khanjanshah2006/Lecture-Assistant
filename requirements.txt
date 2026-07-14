@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+streamlit
+langchain-text-splitters
+langgraph
+chromadb
+pypdf
+groq
+tavily-python
+requests
+python-multipart
+python-dotenv
